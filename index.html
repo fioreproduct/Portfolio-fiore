@@ -2046,6 +2046,30 @@ footer .avail{white-space:normal;min-width:0}
 }
 </style>
 <style id="v39-cvsub">.cv-sub{margin:28px 0 6px;font-size:14px;font-weight:600;letter-spacing:.02em;color:#f4f1ec;opacity:.92}.cv-sec .cv-label+.cv-sub{margin-top:6px}</style>
+<style id="v40-dec">
+#cs-view .td-list{counter-reset:tdc}
+#cs-view .td-list{margin-top:34px;display:grid;gap:0}
+#cs-view .td{border-top:1px solid var(--line);padding:26px 0 30px}
+#cs-view .td:last-child{border-bottom:1px solid var(--line)}
+#cs-view .td>h4{margin:0 0 18px;font-family:var(--font-display);font-weight:550;letter-spacing:-.015em;font-size:clamp(21px,2.1vw,27px);line-height:1.2;color:var(--ink)}
+#cs-view .td-num .td>h4::before{counter-increment:tdc;content:counter(tdc,decimal-leading-zero);display:block;margin-bottom:10px;font-family:var(--font);font-size:12px;font-weight:400;letter-spacing:.12em;color:var(--accent)}
+#cs-view .td dl{display:grid;gap:18px;margin:0}
+#cs-view .td dt{margin:0 0 6px;font-family:var(--font);font-size:11px;font-weight:500;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+#cs-view .td dd{margin:0;font-family:var(--font);font-size:15px;line-height:1.55;color:var(--grey-dark);text-wrap:pretty}
+#cs-view .td .td-why dt{color:var(--accent)}
+#cs-view .td .td-why dd{color:var(--ink)}
+#cs-view .slide.contrast .td>h4,#cs-view .slide.contrast .td .td-why dd{color:var(--contrast-ink)}
+#cs-view .todo{display:inline;padding:1px 7px;border-radius:5px;background:rgba(214,138,42,.18);box-shadow:inset 0 0 0 1px rgba(214,138,42,.55);color:#f0bf7d;font-size:.94em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@media (min-width:760px){
+  #cs-view .td{padding:30px 0 34px}
+  #cs-view .td dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 40px}
+}
+@media (min-width:1100px){
+  #cs-view .td{display:grid;grid-template-columns:minmax(0,11.5em) minmax(0,1fr);gap:44px;align-items:start}
+  #cs-view .td>h4{margin:0;text-wrap:balance}
+  #cs-view .td dl{gap:24px 48px}
+}
+</style>
 </head>
 <body>
 <div id="intro" aria-hidden="true"><div class="w" id="introW"><img class="av" alt="" width="40" height="40"><span class="l">michele</span><span class="sl">/</span><span class="r">fiore</span></div></div>
@@ -2224,7 +2248,7 @@ footer .avail{white-space:normal;min-width:0}
         <div class="arch-shape"><img class="thumb-img" loading="lazy" decoding="async" src="images/promo-card.jpg" alt="Promo Redesign: schermata Promozioni"></div>
         <span class="card-label">Eurobet · UX/UI Challenge</span>
         <h3>Promo Redesign</h3>
-        <p>Ridisegnare le Promozioni, dalla ricerca ai test</p>
+        <p>Ridisegnare le Promozioni, dalla ricerca al piano di test</p>
       </div>
       <div class="project-card arch" style="--c1:#D9622B;--c2:#2b1206;" onclick="openCase('cigarlover')">
         <div class="arch-shape"><div class="thumb mock m-dark v3"><div class="ph up dark back"><div class="scr"><i class="u hd"></i><i class="u hero"></i><i class="u row"></i><i class="u row s"></i><i class="u row"></i><i class="u pill"></i></div></div><div class="ph up dark front"><div class="scr"><i class="u hd"></i><i class="u hero"></i><i class="u row"></i><i class="u row s"></i><i class="u row"></i><i class="u pill"></i></div></div><div class="ring"><span>12:40</span></div></div></div>
@@ -2262,12 +2286,14 @@ footer .avail{white-space:normal;min-width:0}
         <h3>One App</h3>
         <p>Unire Postepay e Bancoposta in una sola app</p>
       </div>
+      <!-- StreamPlay: card rimossa dall'elenco perché non ha ancora un case study. Per rimetterla online togliere questo commento e quello di chiusura qui sotto.
       <div class="project-card arch soon" style="--c1:#D9622B;--c2:#2b1206;">
         <div class="arch-shape"><img loading="lazy" decoding="async" class="thumb-img" src="images/card-streamplay.jpg" alt="StreamPlay"></div>
         <span class="card-label">In arrivo</span>
         <h3>StreamPlay</h3>
         <p>Gioco e streaming, insieme</p>
       </div>
+      -->
       <div class="project-card arch" style="--c1:#D9622B;--c2:#2b1206;" onclick="openCase('designthinking')">
         <div class="arch-shape"><div class="thumb dt-thumb"></div><img loading="lazy" decoding="async" class="thumb-img" src="images/card-dt.jpg" alt="Design Thinking" onerror="this.remove()"></div>
         <span class="card-label">Metodologia</span>
@@ -2316,7 +2342,7 @@ footer .avail{white-space:normal;min-width:0}
       <div><dt>Ruolo</dt><dd>Product Designer</dd></div>
       <div><dt>Team</dt><dd>Squad Gaming: PO e PM, front-end, back-end, iOS e Android, QA, analyst</dd></div>
       <div><dt>Fasi</dt><dd>Understand, Design, Delivery</dd></div>
-          <div><dt>Esito</dt><dd>Una Home con gerarchia più chiara: ricerca a portata, categorie su una riga e ripresa dell'ultimo gioco in alto.</dd></div>
+          <div><dt>Esito</dt><dd>Una direzione di design allineata con team e stakeholder: ricerca a portata, categorie su una riga e ripresa dell'ultimo gioco in alto. Il progetto non è arrivato al rilascio in produzione.</dd></div>
     </dl>
     <p class="ib-nda">Progetto riservato: dati interni e dettagli sensibili sono omessi o generalizzati.</p>
     <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>In breve</span></div>
@@ -2333,7 +2359,7 @@ footer .avail{white-space:normal;min-width:0}
       <div class="sc-text"><span class="sc-tag">AS IS</span><p class="sc-title">Il punto di partenza.</p><p class="sc-sub">Banner, categorie, liste di giochi e promo: tutto in competizione per la stessa attenzione.</p></div>
       <div class="sc-phone"><div class="iphone"><span class="ip-btn ip-l1"></span><span class="ip-btn ip-l2"></span><span class="ip-btn ip-l3"></span><span class="ip-btn ip-r"></span><div class="ip-screen"><video poster="images/vetrine-asis-poster.jpg" autoplay muted loop playsinline preload="metadata" width="384" height="848" aria-label="Home Casino: schermata AS IS, registrazione dell'app"><source src="images/vetrine-asis.mp4" type="video/mp4"><source src="images/vetrine-asis.webm" type="video/webm"></video></div></div></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>01 / 12</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>01 / 14</span></div>
   </section>
 
   <section class="slide tavolo">
@@ -2349,7 +2375,7 @@ footer .avail{white-space:normal;min-width:0}
         <div class="seat" style="--i:0"><b>PO / PM</b><span>Priorità e obiettivi</span></div><div class="seat" style="--i:1"><b>Front-end</b><span>Interfaccia e componenti</span></div><div class="seat" style="--i:2"><b>Back-end</b><span>Dati e servizi</span></div><div class="seat" style="--i:3"><b>iOS / Android</b><span>App mobile</span></div><div class="seat" style="--i:4"><b>QA</b><span>Qualità prima del rilascio</span></div><div class="seat" style="--i:5"><b>Analyst</b><span>Dati e metriche d'uso</span></div><div class="seat self" style="--i:6"><b>Design</b><span>Il filo che unisce</span></div>
       </div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>02 / 12</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>02 / 14</span></div>
   </section>
 
   <section class="slide">
@@ -2360,7 +2386,7 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="num">02</div><h4>Design</h4><p>Traduzione degli insight in pilastri e direzioni concrete di design.</p></div>
       <div class="col-item"><div class="num">03</div><h4>Delivery</h4><p>Validazione delle direzioni con il team e gli stakeholder.</p></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>03 / 12</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>03 / 14</span></div>
   </section>
 
   <section class="slide">
@@ -2371,7 +2397,7 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="num">Benchmark</div><h4>Competitor</h4><p>Analisi del mercato per capire dove eravamo indietro e dove no.</p></div>
       <div class="col-item"><div class="num">Workshop</div><h4>Co-design</h4><p>Sessioni con il team per costruire insieme le prime ipotesi.</p></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>04 / 12</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>04 / 14</span></div>
   </section>
 
   <section class="slide">
@@ -2383,7 +2409,7 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="stat">50/50</div><div class="stat-label">utenti divisi su un tema chiave di navigazione</div></div>
       <div class="col-item"><div class="stat">0</div><div class="stat-label">differenze percepite rispetto ai competitor</div></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>05 / 12</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>05 / 14</span></div>
   </section>
 
   <section class="slide">
@@ -2395,13 +2421,13 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="num">03</div><h4>Personalizzazione</h4><p>Contenuti che si adattano alle abitudini reali di gioco.</p></div>
       <div class="col-item"><div class="num">04</div><h4>Social & Community</h4><p>Uno spazio per condividere l'esperienza con altri giocatori.</p></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>06 / 12</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>06 / 14</span></div>
   </section>
 
   <section class="slide contrast center">
     <div class="slide-number"><span class="num">07</span> La domanda</div>
     <p class="hmw">Come potremmo ridisegnare<br class="br-d"> la Home senza perdere<br class="br-d"> ciò che <em>già funziona</em>?</p>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>07 / 12</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>07 / 14</span></div>
   </section>
 
   <section class="slide">
@@ -2457,7 +2483,7 @@ footer .avail{white-space:normal;min-width:0}
     <div class="closing">
       <p>Ho portato al tavolo due direzioni: una evolutiva, che riordina senza stravolgere, e una radicale, che ripensa la Home attorno al giocatore. Proporre <em>due strade</em> invece di una sola soluzione "giusta" cambia la conversazione con gli stakeholder: si passa dal difendere un'idea al discutere un compromesso.</p>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>08 / 12</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>08 / 14</span></div>
   </section>
 <section class="slide">
     <div class="slide-number"><span class="num">09</span> Decisione</div>
@@ -2468,7 +2494,7 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="num">Il metodo</div><h4>Evidenze, non opinioni</h4><p>Due direzioni a confronto e i dati della survey su 1.000+ utenti.</p></div>
       <div class="col-item"><div class="num">Esito</div><h4>Una direzione condivisa</h4><p>La soluzione finale tiene insieme ordine evolutivo e centralità del giocatore.</p></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>09 / 12</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>09 / 14</span></div>
   </section>
 <section class="slide final">
     <div class="slide-number"><span class="num">10</span> Soluzione finale</div>
@@ -2507,11 +2533,61 @@ footer .avail{white-space:normal;min-width:0}
         <li><b>4</b><div><strong>Gerarchia più chiara</strong><span>Promo, giochi esclusivi e più giocati con ritmo e dimensioni coerenti.</span></div></li>
       </ol>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>10 / 12</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>10 / 14</span></div>
+  </section>
+
+  <section class="slide tradeoffs">
+    <div class="slide-number"><span class="num">11</span> Scelte e alternative scartate</div>
+    <h2>Cosa ho scelto,<br>e cosa ho <em>lasciato fuori</em>.</h2>
+    <img class="mockup-img" src="images/vetrine-td.jpg" alt="Home Casino: le due direzioni a confronto" loading="lazy" onerror="this.remove()">
+    <div class="td-list td-num">
+
+      <article class="td">
+        <h4>Quanto cambiare la Home</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Una soluzione ibrida: l'impianto a righe della direzione evolutiva, più la ricerca e la ripresa del gioco prese dalla direzione radicale.</dd></div>
+          <div><dt>Scartato</dt><dd>La direzione radicale per intero: tab al posto delle categorie, feed verticale in griglia, ricerca al posto di "Esplora" nella barra.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>La direzione radicale cambiava insieme navigazione, taxonomy delle categorie e abitudini consolidate, su un prodotto di gioco dove ogni variazione tocca anche vincoli normativi e di tracciamento. L'ibrido isola il rischio: porta i miglioramenti con l'evidenza più forte (ricerca, ripresa del gioco) senza toccare la struttura di navigazione condivisa con il resto dell'app.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Il pilastro Social &amp; Community resta senza risposta: nessun elemento di community entra nella direzione finale.</dd></div>
+        </dl>
+      </article>
+
+      <article class="td">
+        <h4>Dove mettere la ricerca</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Campo di ricerca fisso in alto nella Home, sopra le categorie.</dd></div>
+          <div><dt>Scartato</dt><dd>Sostituire "Esplora" con la ricerca nella barra di navigazione in basso, come nella direzione radicale.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>Nell'app AS IS non esisteva alcuna ricerca in Home: era il gap più urgente da chiudere. Sostituire "Esplora" nella barra significa ridefinire una voce di navigazione condivisa con altre sezioni dell'app, con un impatto più ampio del solo redesign della Home. Mettere la ricerca in alto è un intervento additivo: risolve il problema subito, senza rimettere in discussione la barra di navigazione.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>La ricerca occupa spazio verticale sopra i giochi, in una Home dove ogni riga compete per l'attenzione.</dd></div>
+        </dl>
+      </article>
+
+      <article class="td">
+        <h4>Categorie su una riga o tab</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Categorie su una riga scorrevole in orizzontale, sopra i contenuti.</dd></div>
+          <div><dt>Scartato</dt><dd>Tab fisse al posto delle liste di categorie, che avrebbero portato la navigazione a un tocco.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>Le categorie del Casino (Tutti, Slot, Roulette, Live, Carte, Videopoker, Slot Premium) sono già più di quante ne reggano delle tab senza troncare le etichette o nascondere le ultime in un "altro". Una riga scorrevole scala quando il catalogo cresce o il team contenuti aggiunge una categoria, senza dover ridisegnare un componente di navigazione su iOS e Android.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Oltre le prime categorie si esce dallo schermo: serve uno scorrimento orizzontale per vedere le altre.</dd></div>
+        </dl>
+      </article>
+
+      <article class="td">
+        <h4>Da cosa parte la Home</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>"Riprendi a giocare" come primo blocco dopo ricerca e categorie, con l'ultima sessione del giocatore.</dd></div>
+          <div><dt>Scartato</dt><dd>L'hero personale a tutta altezza della direzione radicale, che apriva la Home sull'ultimo gioco.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>Un hero a tutta altezza dedicato solo alla ripresa del gioco avrebbe spinto più in basso promo e giochi più giocati, contenuti su cui business e marketing hanno obiettivi di visibilità nella prima schermata. Un blocco compatto porta la personalizzazione subito sotto le categorie, lasciando spazio al resto nella stessa schermata: un compromesso tra personalizzazione e visibilità commerciale.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Chi non ha ancora una sessione non vede il blocco "Riprendi a giocare": quello spazio passa alla riga successiva, così la Home non mostra un vuoto.</dd></div>
+        </dl>
+      </article>
+
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>11 / 14</span></div>
   </section>
 
   <section class="slide">
-    <div class="slide-number"><span class="num">11</span> Design system</div>
+    <div class="slide-number"><span class="num">12</span> Design system</div>
     <h2>Un solo <em>ritmo</em> per tutta la Home.</h2>
     <p class="body-text">Righe, categorie e card seguono regole comuni, così ogni sezione della Home si legge allo stesso modo.</p>
     <div class="four-col">
@@ -2520,20 +2596,41 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="num">Delivery</div><h4>Validazione prima della consegna</h4><p>Direzioni verificate con team e stakeholder nella fase di Delivery.</p></div>
       <div class="col-item"><div class="num">Squad</div><h4>Con chi l'ho costruita</h4><p>Product, front-end, back-end, iOS, Android, QA e analyst, allo stesso tavolo.</p></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>11 / 12</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>12 / 14</span></div>
   </section>
 
   <section class="slide">
-    <div class="slide-number"><span class="num">12</span> I numeri</div>
-    <h2>I numeri che hanno <em>guidato</em> il progetto.</h2>
+    <div class="slide-number"><span class="num">13</span> Cosa ho misurato</div>
+    <h2>Numeri di ricerca,<br>non di <em>post-lancio</em>.</h2>
+    <p class="body-text">I numeri qui sotto vengono dalla survey fatta prima di disegnare. Hanno guidato le scelte, non le hanno verificate dopo il rilascio.</p>
     <div class="four-col">
       <div class="col-item"><div class="stat">1.000+</div><div class="stat-label">utenti ascoltati con la survey prima di disegnare</div></div>
       <div class="col-item"><div class="stat">70%</div><div class="stat-label">preferisce le slot: categorie e slot restano in primo piano</div></div>
-      <div class="col-item"><div class="stat">2</div><div class="stat-label">direzioni portate al tavolo e messe a confronto</div></div>
-      <div class="col-item"><div class="stat">4</div><div class="stat-label">pilastri a guidare ogni scelta di design</div></div>
+      <div class="col-item"><div class="stat">45%</div><div class="stat-label">chiede più personalizzazione dei contenuti</div></div>
+      <div class="col-item"><div class="stat">50/50</div><div class="stat-label">utenti divisi su un tema chiave di navigazione</div></div>
+    </div>
+    <div class="td-list" style="margin-top:46px">
+      <article class="td">
+        <h4>Esito post-lancio</h4>
+        <dl>
+          <div><dt>Validazione prima del rilascio</dt><dd>Le due direzioni sono state verificate con team e stakeholder nella fase di Delivery. Non sono state testate con utenti.</dd></div>
+          <div class="td-why"><dt>Dopo il rilascio</dt><dd>Il progetto non è mai arrivato in produzione: si è fermato all'allineamento interno sulla direzione finale. Non esiste quindi un esito misurato dopo il lancio, né con utenti né con dati di prodotto.</dd></div>
+        </dl>
+      </article>
     </div>
     <div class="closing"><p>L'obiettivo: una Home più chiara da leggere e più rapida da usare, con meno righe in competizione e più strada verso il gioco giusto.</p></div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>12 / 12</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>13 / 14</span></div>
+  </section>
+
+  <section class="slide tradeoffs">
+    <div class="slide-number"><span class="num">14</span> Cosa rifarei</div>
+    <h2>Cosa farei <em>diversamente</em> oggi.</h2>
+    <div class="three-col">
+      <div class="col-item"><div class="num">01</div><h4>Spingere per un rilascio, anche parziale</h4><p>Il progetto si è fermato all'allineamento interno. Oggi insisterei per rilasciare almeno ricerca e "Riprendi a giocare" in forma ridotta, per avere un segnale reale prima che le priorità cambiassero.</p></div>
+      <div class="col-item"><div class="num">02</div><h4>Testare le direzioni con i giocatori</h4><p>Porterei le due direzioni davanti a 5-7 giocatori prima di sceglierne una, invece di validarle solo con team e stakeholder, e fisserei da subito le metriche per leggere un eventuale rilascio.</p></div>
+      <div class="col-item"><div class="num">03</div><h4>Chiudere il pilastro community</h4><p>Il quarto pilastro resta senza risposta: proporrei un passo piccolo e misurabile invece di rimandarlo a una fase successiva mai arrivata.</p></div>
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>14 / 14</span></div>
   </section>
 
 </div>
@@ -2554,7 +2651,7 @@ footer .avail{white-space:normal;min-width:0}
       <div><dt>Ruolo</dt><dd>UX/UI Designer, challenge</dd></div>
       <div><dt>Team</dt><dd>Lavoro individuale</dd></div>
       <div><dt>Fasi</dt><dd>Discover, Benchmark, Nuova Promo, Validazione</dd></div>
-          <div><dt>Esito</dt><dd>Concept della sezione Promozioni e piano di test pronti per la validazione con gli utenti.</dd></div>
+          <div><dt>Esito</dt><dd>Concept della sezione Promozioni e piano di usability test. Il concept non è stato testato con utenti né rilasciato: è un esercizio progettuale, non un prodotto in produzione.</dd></div>
     </dl>
     
     <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>In breve</span></div>
@@ -2569,9 +2666,9 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="stat-label"><b>Discover.</b> Analisi dell'esperienza attuale e dei problemi UX.</div></div>
       <div class="col-item"><div class="stat-label"><b>Benchmark.</b> Confronto con i competitor per trovare le best practice.</div></div>
       <div class="col-item"><div class="stat-label"><b>Nuova Promo.</b> Wireframe, user flow e design.</div></div>
-      <div class="col-item"><div class="stat-label"><b>Validazione.</b> Test di usabilità con gli utenti.</div></div>
+      <div class="col-item"><div class="stat-label"><b>Validazione.</b> Piano di usability test, progettato ma non eseguito.</div></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Challenge</span><span>01 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Challenge</span><span>01 / 07</span></div>
   </section>
 
   <section class="slide">
@@ -2588,7 +2685,7 @@ footer .avail{white-space:normal;min-width:0}
       </div>
       <div class="pr-phs"><figure class="pr-ph"><img src="images/promo-asis.jpg" alt="Promozioni, situazione di partenza" loading="lazy" decoding="async"><figcaption>AS IS</figcaption></figure></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Challenge</span><span>02 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Challenge</span><span>02 / 07</span></div>
   </section>
 
   <section class="slide">
@@ -2605,7 +2702,7 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="stat-label"><b>Elementi visivi.</b> Layout essenziale e immagini tematiche per ogni offerta.</div></div>
       <div class="col-item"><div class="stat-label"><b>CTA ed engagement.</b> Azioni più evidenti, con vantaggi esclusivi per la community.</div></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Challenge</span><span>03 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Challenge</span><span>03 / 07</span></div>
   </section>
 
   <section class="slide">
@@ -2624,21 +2721,72 @@ footer .avail{white-space:normal;min-width:0}
         <figure class="pr-ph concept"><img src="images/promo-sim-2.jpg" alt="Simulazione bonus" loading="lazy" decoding="async"><figcaption>Concept · Simulazione</figcaption></figure>
       </div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Challenge</span><span>04 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Challenge</span><span>04 / 07</span></div>
   </section>
 
   <section class="slide">
     <div class="slide-number"><span class="num">05</span> Validazione</div>
-    <h2>Come <em>validarla</em>.</h2>
-    <p class="body-text">In che modo la riprogettazione della sezione "Promozioni" migliora l'esperienza utente e incentiva la partecipazione ai bonus? Questa la domanda di ricerca che guida il test.</p>
+    <h2>Come <em>la validerei</em>.</h2>
+    <p class="body-text">Questo è un piano di test, non un test eseguito: la challenge si è chiusa con il concept e con il protocollo pronto. In che modo la riprogettazione della sezione "Promozioni" migliora l'esperienza utente e incentiva la partecipazione ai bonus? Questa la domanda di ricerca che guiderebbe il test.</p>
     <div class="four-col pr-test">
       <div class="col-item"><div class="stat-label"><b>Chiarezza.</b> Valutare la navigazione nella sezione Promozioni.</div></div>
       <div class="col-item"><div class="stat-label"><b>Efficacia.</b> Misurare l'efficacia dei nuovi elementi visivi e testuali.</div></div>
       <div class="col-item"><div class="stat-label"><b>Semplicità.</b> Esaminare esplorazione, filtri e struttura delle offerte.</div></div>
       <div class="col-item"><div class="stat-label"><b>Engagement.</b> Validare la comunicazione delle promozioni.</div></div>
     </div>
-    <p class="body-text pr-method">Metodo quali-quantitativo, usability test con 5-7 utenti abituati alle app di scommesse sportive, 4 task, sessioni da 40 minuti in remoto, con Teams, Mire e Word.</p>
-    <div class="slide-footer"><span><span class="dot"></span>Challenge</span><span>05 / 05</span></div>
+    <p class="body-text pr-method">Metodo quali-quantitativo, usability test con 5-7 utenti abituati alle app di scommesse sportive, 4 task, sessioni da 40 minuti in remoto, con Teams, Miro e Word.</p>
+    <div class="slide-footer"><span><span class="dot"></span>Challenge</span><span>05 / 07</span></div>
+  </section>
+
+  <section class="slide tradeoffs">
+    <div class="slide-number"><span class="num">06</span> Scelte e alternative scartate</div>
+    <h2>Cosa ho scelto,<br>e cosa ho <em>lasciato fuori</em>.</h2>
+    <img class="mockup-img" src="images/promo-td.jpg" alt="Promo Redesign: alternative a confronto" loading="lazy" onerror="this.remove()">
+    <div class="td-list td-num">
+
+      <article class="td">
+        <h4>Quale area ridisegnare</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>L'area Promozioni, il punto in cui gli utenti scoprono le offerte.</dd></div>
+          <div><dt>Scartato</dt><dd>La Home e la Cassa, le altre due sezioni spesso oggetto di redesign in queste challenge.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>È un'area strategica per il business e allo stesso tempo migliorabile: i problemi erano visibili già nell'analisi dell'esistente, dalla gerarchia dei titoli alle CTA poco distinguibili. Home e Cassa avevano meno margine di miglioramento visibile a un primo sguardo, e il perimetro di una challenge individuale non poteva coprire l'intero prodotto.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Lavorando su una sola area, il concept non risolve la coerenza con il resto dell'app, che resta invariato.</dd></div>
+        </dl>
+      </article>
+
+      <article class="td">
+        <h4>Il simulatore di bonus</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Un simulatore che permette di combinare i bonus e vedere in anteprima quelli disponibili.</dd></div>
+          <div><dt>Scartato</dt><dd>Restare su filtri e categorie, senza aggiungere una funzione nuova alla sezione.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>Nasce dal benchmark, non dal Discover: Revolut e altri prodotti finanziari usano strumenti di simulazione per rendere interattiva la scoperta di un vantaggio. L'ho portato nelle Promozioni per trasformare la sezione da lista passiva a momento di scoperta attiva. Nessuno dei cinque problemi rilevati lo richiedeva esplicitamente: è l'elemento più sperimentale del concept, e lo dichiaro come tale.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>È la parte più costosa da costruire e la più lontana dall'esistente: senza test resta l'ipotesi più rischiosa del concept.</dd></div>
+        </dl>
+      </article>
+
+      <article class="td">
+        <h4>Dove mettere la CTA</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>CTA ripetuta anche nell'header, con contrasto alto e microtesti che accompagnano l'azione.</dd></div>
+          <div><dt>Scartato</dt><dd>Tenere una sola CTA in fondo alla scheda promozione, come nella versione di partenza.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>Nell'analisi dell'esistente la CTA "Registrati" era visibile ma non si distingueva dal resto della pagina: l'azione principale non aveva un peso diverso dagli altri elementi.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Una CTA ripetuta aumenta la pressione commerciale su una pagina che deve restare leggibile: su un prodotto di gioco è un equilibrio da verificare con gli utenti.</dd></div>
+        </dl>
+      </article>
+
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Challenge</span><span>06 / 07</span></div>
+  </section>
+
+  <section class="slide tradeoffs">
+    <div class="slide-number"><span class="num">07</span> Cosa rifarei</div>
+    <h2>Cosa farei <em>diversamente</em> oggi.</h2>
+    <div class="three-col">
+      <div class="col-item"><div class="num">01</div><h4>Eseguire il test, non solo progettarlo</h4><p>Il piano è pronto da tempo. Oggi lo eseguirei anche in forma ridotta, con 5 utenti, per non lasciare il concept senza verifica.</p></div>
+      <div class="col-item"><div class="num">02</div><h4>Partire dai problemi rilevati</h4><p>Legherei ogni elemento nuovo, simulatore compreso, a uno dei cinque problemi emersi nel Discover, invece di aggiungerlo come opportunità a parte.</p></div>
+      <div class="col-item"><div class="num">03</div><h4>Misurare la pressione commerciale</h4><p>In un prodotto di gioco verificherei che le CTA più evidenti non spingano oltre il necessario, inserendo la chiarezza delle condizioni tra i criteri di successo.</p></div>
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Challenge</span><span>07 / 07</span></div>
   </section>
 
 </div>
@@ -2729,11 +2877,70 @@ footer .avail{white-space:normal;min-width:0}
       </div>
     </section>
 
+    <section class="art-sec">
+      <div class="art-head"><div class="art-eye">Scelte e alternative scartate</div><h2 class="art-h">Cosa ho scelto,<br>e cosa ho <em>lasciato fuori</em>.</h2></div>
+      <div class="art-main">
+        <img class="mockup-img" src="images/xsell-td.jpg" alt="Cross-selling: configurazioni a confronto" loading="lazy" onerror="this.remove()">
+        <div class="td-list td-num">
+
+          <article class="td">
+            <h4>Rimandare o mostrare</h4>
+            <dl>
+              <div><dt>Scelto</dt><dd>Una vetrina con i giochi dentro l'app Sport, nella tab Casino.</dd></div>
+              <div><dt>Scartato</dt><dd>Tenere l'icona flottante che rimandava alla pagina Casino, senza mostrare nulla prima del salto.</dd></div>
+              <div class="td-why"><dt>Perché</dt><dd>I dati dicevano che il problema era a monte: solo il 9,3% degli utenti Sport arrivava alla pagina Casino. Chi arrivava convertiva (19,2% lanciava un gioco), quindi il margine era nella scoperta, non nella pagina di destinazione.</dd></div>
+              <div><dt>Compromesso accettato</dt><dd>Costruire e mantenere una vetrina dentro l'app Sport significa duplicare parte del catalogo e tenerlo sincronizzato con l'app Casino: più lavoro per il team Sport, che ospita contenuti fuori dal suo dominio.</dd></div>
+            </dl>
+          </article>
+
+          <article class="td">
+            <h4>Come presentare i giochi</h4>
+            <dl>
+              <div><dt>Scelto</dt><dd>Righe quadrate, in versione chiara, coerente con la grafica dell'app Sport.</dd></div>
+              <div><dt>Scartato</dt><dd>Le altre configurazioni provate: mosaici, e la versione scura in stile Casino.</dd></div>
+              <div class="td-why"><dt>Perché</dt><dd>La versione chiara manteneva continuità visiva con l'app Sport, dove l'utente si trovava già: uno stile scuro avrebbe segnalato un cambio di prodotto proprio nel momento in cui dovevo convincerlo a restare. Le righe quadrate mostravano più giochi a schermo rispetto al mosaico, utile vista la varietà di categorie.</dd></div>
+              <div><dt>Compromesso accettato</dt><dd>Il mosaico valorizzava meglio i giochi di punta con immagini più grandi: la configurazione scelta ne mostra di più, con minore impatto visivo sul singolo titolo.</dd></div>
+            </dl>
+          </article>
+
+          <article class="td">
+            <h4>Un solo invito, non molti</h4>
+            <dl>
+              <div><dt>Scelto</dt><dd>Un unico rimando in fondo alla vetrina: "Scopri gli altri giochi in app Casino".</dd></div>
+              <div><dt>Scartato</dt><dd>Più inviti distribuiti nella vetrina, uno per ogni categoria o riga di giochi.</dd></div>
+              <div class="td-why"><dt>Perché</dt><dd>Più inviti avrebbero trasformato la vetrina in una pubblicità continua del Casino dentro l'app Sport, un rischio per chi è lì solo per lo sport. Un unico invito rispetta il contesto: chi è interessato lo trova, chi non lo è non viene interrotto riga per riga.</dd></div>
+              <div><dt>Compromesso accettato</dt><dd>Chi non scorre fino in fondo non vede mai l'invito a scoprire l'app Casino: resta il dettaglio gioco come altra via d'ingresso, che gestisce anche il caso in cui l'app Casino non sia installata.</dd></div>
+            </dl>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="art-sec">
+      <div class="art-head"><div class="art-eye">Cosa rifarei</div><h2 class="art-h">Cosa farei <em>diversamente</em> oggi.</h2></div>
+      <div class="art-main">
+        <div class="td-list">
+          <article class="td">
+            <h4>Il tracciamento prima del rilascio</h4>
+            <dl>
+              <div class="td-why"><dt>Oggi</dt><dd>Verificherei il piano di tracciamento prima del rilascio, non dopo, concordando con l'analyst gli eventi da misurare e un periodo di confronto pulito.</dd></div>
+            </dl>
+          </article>
+          <article class="td">
+            <h4>Un confronto controllato</h4>
+            <dl>
+              <div class="td-why"><dt>Oggi</dt><dd>Chiederei un rilascio progressivo o un gruppo di controllo, per attribuire il risultato alla vetrina e non al periodo.</dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
 
     <section class="art-sec art-full art-last">
       <div class="art-eye">Risultato</div>
       <p class="art-lead">Dopo il rilascio, i giochi lanciati dall'app Sport sono <em>sensibilmente più alti dell'anno prima</em>.</p>
-      <p class="art-body art-note">Dato interno generalizzato. È un indicatore, non una prova isolata: il periodo include una finestra con problemi di tracciamento.</p>
+      <p class="art-body art-note">Dato interno generalizzato, confronto anno su anno. Lo presento come indicazione di direzione, non come prova: il confronto non era controllato, nel periodo osservato ci sono altre variabili e una finestra in cui gli eventi di lancio gioco non sono stati registrati correttamente. Durata della finestra ed eventi coinvolti restano dati interni riservati: nel confronto quel periodo è stato escluso, per non distorcere il risultato.</p>
     </section>
 
   </article>
@@ -2766,7 +2973,7 @@ footer .avail{white-space:normal;min-width:0}
     <div class="slide-number"><span class="num">01</span> Contesto</div>
     <h2>Un mercato frammentato,<br>un momento <em>ignorato</em>.</h2>
     <p class="body-text">Cigar Lover è un'app per chi ama i sigari e per chi è curioso di scoprirli: non un catalogo, non un inventario, ma un compagno che trasforma ogni fumata in un momento da ricordare. Prima di disegnare qualsiasi schermata ho voluto capire cosa esisteva già, e cosa mancava davvero.</p>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>01 / 07</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>01 / 10</span></div>
   </section>
 
   <section class="slide">
@@ -2777,7 +2984,7 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="num">Benchmark</div><h4>6 competitor</h4><p>Cigarbase, Capa Cigars, Boxpressd, Cigar Dojo, Cigar Scanner, Puro: matrice feature per feature.</p></div>
       <div class="col-item"><div class="num">Analisi</div><h4>Qualitativa</h4><p>Lettura delle risposte aperte per trovare pattern che i numeri da soli non mostrano.</p></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>02 / 07</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>02 / 10</span></div>
   </section>
 
   <section class="slide">
@@ -2789,7 +2996,7 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="stat">6</div><div class="stat-label">momenti critici non presidiati da nessuno</div></div>
       <div class="col-item"><div class="stat">0</div><div class="stat-label">dei 6 competitor analizzati accompagna l'utente durante la fumata</div></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>03 / 07</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>03 / 10</span></div>
   </section>
 
   <section class="slide">
@@ -2805,7 +3012,7 @@ footer .avail{white-space:normal;min-width:0}
       <div class="mk-ph p2"><img class="mk-real" src="images/cigarlover-app-2.png" alt="" onerror="this.remove()"><div class="mk-scr ai"><i class="sb"></i><b class="t">Per te stasera</b><div class="chips"><span class="on">Leggero</span><span>Medio</span><span>Forte</span></div><div class="chips"><span>30′</span><span class="on">60′</span><span>90′</span></div><div class="chips"><span class="on">Whisky</span><span>Rum</span></div><div class="card"><i></i><div><strong>Robusto Habano</strong><em>Cremoso, cacao, cuoio</em></div></div></div></div>
       <div class="mk-ph p3"><img class="mk-real" src="images/cigarlover-app-3.png" alt="" onerror="this.remove()"><div class="mk-scr sess"><i class="sb"></i><b class="t">Sessione</b><div class="ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42"/><circle class="pg" cx="50" cy="50" r="42"/></svg><span>42:10</span></div><div class="thirds"><i class="d"></i><i class="d"></i><i></i></div><div class="pair"><small>Pairing</small><strong>Whisky torbato</strong></div></div></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>04 / 08</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>04 / 10</span></div>
   </section>
 
   <section class="slide">
@@ -2816,20 +3023,20 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="num">Nel processo</div><h4>Dal flusso al prototipo</h4><p>Ho usato strumenti AI di vibe coding per trasformare i flussi in un prototipo funzionante e in una landing live, senza aspettare un team di sviluppo.</p></div>
       <div class="col-item"><div class="num">Il mio ruolo</div><h4>La direzione resta di design</h4><p>Ricerca, strategia, scelte di prodotto e verifica dei risultati: l'AI accelera la costruzione, le decisioni restano mie.</p></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>05 / 08</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>05 / 10</span></div>
   </section>
 
   <section class="slide contrast center">
     <div class="slide-number"><span class="num">06</span> Il Differenziatore</div>
     <p class="hmw">Tra i competitor analizzati, nessuno accompagna l'utente <em>durante</em> la fumata, solo prima e dopo.</p>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>06 / 08</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>06 / 10</span></div>
   </section>
 
   <section class="slide">
     <div class="slide-number"><span class="num">07</span> Onboarding</div>
     <h2>Cinque passi che <em>insegnano</em>,<br>non interrogano.</h2>
     <p class="body-text">La sessione guidata, timer sul formato, pairing con il drink, playlist generata dall'AI e un coach che accompagna terzo dopo terzo, è il cuore del prodotto. Attorno, un onboarding in 5 step raccoglie il profilo gustativo dell'utente mentre gli insegna le basi, invece di limitarsi a interrogarlo.</p>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>07 / 08</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>07 / 10</span></div>
   </section>
 
   <section class="slide">
@@ -2848,7 +3055,67 @@ footer .avail{white-space:normal;min-width:0}
     <div class="closing">
       <p>Il progetto è ancora in fase di sviluppo, ma la ricerca ha già validato l'intuizione di partenza: il mercato non manca di cataloghi o inventari, manca di qualcuno che accompagni davvero l'utente nel momento della fumata, <em>quello</em> che tutti gli altri ignorano.</p>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>08 / 08</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>08 / 10</span></div>
+  </section>
+
+  <section class="slide tradeoffs">
+    <div class="slide-number"><span class="num">09</span> Scelte e alternative scartate</div>
+    <h2>Cosa ho scelto,<br>e cosa ho <em>lasciato fuori</em>.</h2>
+    <div class="td-list td-num">
+
+      <article class="td">
+        <h4>Che prodotto costruire</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Un compagno che accompagna la singola fumata, dalla scelta del sigaro alla sessione guidata.</dd></div>
+          <div><dt>Scartato</dt><dd>Il catalogo e l'inventario dell'humidor, cioè il modello che adottano i competitor analizzati.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>Nessuno dei sei competitor analizzati presidia il momento della fumata: tutti lavorano prima e dopo. Costruire l'ennesimo catalogo significava entrare in un'area già affollata, senza un motivo per essere scelti.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Senza catalogo e inventario mancano le funzioni che i fumatori esperti danno per scontate, e il confronto diretto con i competitor parte in svantaggio.</dd></div>
+        </dl>
+      </article>
+
+      <article class="td">
+        <h4>Due flussi invece di uno</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Due porte d'ingresso: "ho già il sigaro", con la scansione della fascetta, e "devo scegliere", con il consiglio dell'AI.</dd></div>
+          <div><dt>Scartato</dt><dd>Un flusso unico che parte sempre dal consiglio, con la scansione come funzione secondaria.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>Nelle interviste emergeva una distinzione netta: chi arriva con il sigaro già in mano vuole informazioni rapide, chi deve ancora scegliere vuole essere guidato. Trattarli come un unico momento avrebbe significato far rispondere a domande di contesto, voglia, tempo, drink, anche a chi aveva già deciso, rallentando l'unica interazione che quella persona cercava.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Due porte all'avvio sono una scelta in più chiesta all'utente, su un prodotto che punta a togliere attrito.</dd></div>
+        </dl>
+      </article>
+
+      <article class="td">
+        <h4>Onboarding che insegna</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Cinque passi che raccolgono il profilo gustativo mentre spiegano le basi.</dd></div>
+          <div><dt>Scartato</dt><dd>Un questionario diretto sul profilo aromatico, più breve ma che dà per scontata la competenza.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>L'app si rivolge anche a chi è curioso e non conosce ancora i sigari. A quelle persone un questionario diretto sul profilo aromatico non può chiedere nulla di utile, perché non hanno ancora le parole per rispondere.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Cinque passi allungano l'ingresso nell'app e sono il punto dove si perde più facilmente chi arriva già esperto.</dd></div>
+        </dl>
+      </article>
+
+      <article class="td">
+        <h4>Prototipo prima della UI</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Tre schermate funzionanti costruite con strumenti AI, per provare i due flussi.</dd></div>
+          <div><dt>Scartato</dt><dd>Passare direttamente alla UI definitiva e a un prototipo ad alta fedeltà in Figma.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>I due flussi erano l'ipotesi da verificare, non l'estetica. Un prototipo funzionante permette di provarli con persone reali prima di investire tempo su un'interfaccia che potrebbe cambiare.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Il prototipo ha una resa visiva grezza: va bene per provare i flussi, non per valutare la qualità percepita del prodotto.</dd></div>
+        </dl>
+      </article>
+
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>09 / 10</span></div>
+  </section>
+
+  <section class="slide tradeoffs">
+    <div class="slide-number"><span class="num">10</span> Cosa rifarei</div>
+    <h2>Cosa farei <em>diversamente</em> oggi.</h2>
+    <div class="three-col">
+      <div class="col-item"><div class="num">01</div><h4>Testare il prototipo con i fumatori intervistati</h4><p>Le 23 persone della ricerca sono già un campione raggiungibile. Riporterei il prototipo da loro prima di costruire altro.</p></div>
+      <div class="col-item"><div class="num">02</div><h4>Definire cosa rende valida la waitlist</h4><p>Fisserei in anticipo quante iscrizioni, e da chi, servono per dire che l'intuizione regge. Senza una soglia il dato resta un segnale senza lettura.</p></div>
+      <div class="col-item"><div class="num">03</div><h4>Verificare il riconoscimento della fascetta</h4><p>La scansione è la promessa più esposta a fallire su fascette rovinate o poco illuminate: la proverei sul campo prima di metterla al centro.</p></div>
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>10 / 10</span></div>
   </section>
 </div>
 
@@ -2880,7 +3147,7 @@ footer .avail{white-space:normal;min-width:0}
     <h2>Da touchpoint fisici a <em>value proposition</em> digitale.</h2>
     <p class="body-text">Il progetto è partito come un redesign dei touchpoint fisici della carta Postepay Evolution. Durante la fase di assessment e ricerca sono emerse molte più opportunità di quanto previsto: pagamenti cardless da smartphone o smartwatch, integrazione con Apple Pay e Google Pay, utilizzo contactless semplicemente avvicinando il telefono al POS.</p>
     <img class="mockup-img" src="images/postepay-2-crop.jpg" alt="Postepay Evolution: app reale">
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>01 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>01 / 07</span></div>
   </section>
 
   <section class="slide">
@@ -2891,7 +3158,7 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="num">02</div><h4>Ricerca</h4><p>Emergono nuove opportunità legate al target di riferimento, oltre il perimetro iniziale.</p></div>
       <div class="col-item"><div class="num">03</div><h4>Lean Experiment</h4><p>100+ persone coinvolte per validare e ottimizzare processo e soluzioni con gli utenti finali.</p></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>02 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>02 / 07</span></div>
   </section>
 
   <section class="slide dec">
@@ -2910,7 +3177,8 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="stat">8</div><div class="stat-label">minuti per l'intera esperienza di sottoscrizione</div></div>
     </div>
     <p class="body-text" style="margin-top:32px;">Abbiamo progettato una nuova esperienza dedicata agli utenti, garantendo un percorso end-to-end, completamente digitale e cross-platform.</p>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>03 / 05</span></div>
+    <p class="body-text art-note">Questi tempi sono stati rilevati durante il Lean Experiment, su più di 100 persone, non sul traffico reale dopo il rilascio. Non ho seguito il flusso dopo il rilascio in produzione: non ho un dato post-lancio da citare, nemmeno in forma generalizzata.</p>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>03 / 07</span></div>
   </section>
 
   <section class="slide">
@@ -2920,13 +3188,64 @@ footer .avail{white-space:normal;min-width:0}
     <div class="closing">
       <p>La creazione della value proposition è stata parte di un processo trasformativo: abbiamo costruito un ponte tra touchpoint fisico e digitale, validando con un Lean Experiment sia il processo sia le soluzioni immaginate, per costruire il prodotto finale sulle esigenze reali degli utenti.</p>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>04 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>04 / 07</span></div>
+  </section>
+
+  <section class="slide tradeoffs">
+    <div class="slide-number"><span class="num">05</span> Scelte e alternative scartate</div>
+    <h2>Cosa abbiamo scelto,<br>e cosa abbiamo <em>lasciato fuori</em>.</h2>
+    <img class="mockup-img" src="images/postepay-td.jpg" alt="Postepay Evolution: alternative a confronto" loading="lazy" onerror="this.remove()">
+    <div class="td-list td-num">
+
+      <article class="td">
+        <h4>Il perimetro del progetto</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Riaprire il perimetro e progettare una value proposition digitale, con l'acquisto della carta in autonomia.</dd></div>
+          <div><dt>Scartato</dt><dd>Restare dentro il mandato iniziale, cioè il redesign dei touchpoint fisici della carta.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>L'assessment ha mostrato che il valore si stava spostando altrove: pagamenti cardless da smartphone e smartwatch, Apple Pay e Google Pay, contactless al POS. Ridisegnare i materiali fisici avrebbe migliorato un punto di contatto sempre meno usato.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Allargare il perimetro significa allungare i tempi e rimettere in discussione un lavoro già approvato.</dd></div>
+        </dl>
+      </article>
+
+      <article class="td">
+        <h4>Autonomia o consulenza</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Un funnel che l'utente completa da solo, con un tool di assistenza che aiuta a scegliere l'offerta.</dd></div>
+          <div><dt>Scartato</dt><dd>Tenere la consulenza diretta come percorso principale, con il digitale a supporto.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>La ricerca mostrava utenti a proprio agio con acquisti digitali su altri prodotti finanziari, carte e app bancarie, e il canale fisico aveva tempi di attesa più lunghi per una sottoscrizione semplice. La proposta è stata accolta con cautela da chi presidiava lo sportello, preoccupato di perdere un punto di contatto diretto con il cliente.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Chi non si sente a proprio agio con un acquisto interamente digitale resta servito dal canale fisico, che non è stato eliminato: il funnel autonomo si affianca, non sostituisce.</dd></div>
+        </dl>
+      </article>
+
+      <article class="td">
+        <h4>Come validare</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Un Lean Experiment con più di 100 persone, su processo e soluzioni insieme.</dd></div>
+          <div><dt>Scartato</dt><dd>Un ciclo di usability test classici su 5-8 utenti, più rapido ma limitato alla sola interfaccia.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>Il perimetro era cambiato da touchpoint fisico a value proposition digitale: serviva validare anche il processo end-to-end, incluso il back-end che elabora il contratto, non solo le schermate. Un usability test classico avrebbe verificato l'interfaccia ma non il funzionamento reale del flusso.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>I tempi rilevati vengono da un contesto di test, con persone che sanno di essere osservate: sono un'indicazione, non la prestazione reale del prodotto.</dd></div>
+        </dl>
+      </article>
+
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>05 / 07</span></div>
+  </section>
+
+  <section class="slide tradeoffs">
+    <div class="slide-number"><span class="num">06</span> Cosa rifarei</div>
+    <h2>Cosa farei <em>diversamente</em> oggi.</h2>
+    <div class="three-col">
+      <div class="col-item"><div class="num">01</div><h4>Seguire il flusso dopo il rilascio</h4><p>Chiederei di vedere i dati del funnel in produzione, non solo quelli dell'esperimento, per sapere se gli 8 minuti reggono fuori dal test.</p></div>
+      <div class="col-item"><div class="num">02</div><h4>Misurare chi abbandona, non solo chi arriva in fondo</h4><p>Il tempo di completamento dice poco su chi si ferma prima. Guarderei il punto esatto di abbandono lungo il funnel.</p></div>
+      <div class="col-item"><div class="num">03</div><h4>Coinvolgere prima chi sta allo sportello</h4><p>Portare il canale fisico dentro il progetto fin dall'assessment riduce la resistenza quando il perimetro si sposta sul digitale.</p></div>
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>06 / 07</span></div>
   </section>
 
   <section class="slide contrast center">
-    <div class="slide-number"><span class="num">05</span> Chiusura</div>
+    <div class="slide-number"><span class="num">07</span> Chiusura</div>
     <p class="hmw">Un redesign dei touchpoint fisici è diventato una <em>value proposition</em> completamente digitale.</p>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>05 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>07 / 07</span></div>
   </section>
 </div>
 
@@ -2956,14 +3275,14 @@ footer .avail{white-space:normal;min-width:0}
     <div class="slide-number"><span class="num">01</span> Contesto</div>
     <h2>Un cruscotto cresciuto senza <em>criterio</em>.</h2>
     <p class="body-text">L'obiettivo era ottimizzare il cruscotto dei prodotti in App, migliorando l'accessibilità ai dati finanziari e la chiarezza delle informazioni. Bisognava considerare l'impostazione della SuperApp, i nuovi progetti di Subscription Management, la scalabilità futura, la retroattività dei cruscotti esistenti e funzioni delicate come le domiciliazioni. Avevamo bisogno, in tempi rapidi, di un punto di vista diverso.</p>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>01 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>01 / 08</span></div>
   </section>
 
   <section class="slide">
     <div class="slide-number"><span class="num">02</span> Metodo</div>
     <h2>Guerrilla <em>Card Sorting</em>.</h2>
     <p class="body-text">Il card sorting è una tecnica di design dell'informazione che aiuta a creare una struttura intuitiva e facile da navigare: agli utenti vengono mostrate informazioni, spesso su carte fisiche o virtuali, e viene chiesto di raggrupparle nelle categorie che hanno senso per loro. In versione "guerrilla", rapida e a basso costo, per avere risposte in tempi stretti.</p>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>02 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>02 / 08</span></div>
   </section>
 
   <section class="slide">
@@ -2975,7 +3294,7 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="num">03</div><h4>Domiciliazioni ambigue</h4><p>La categoria che genera più dubbi nell'ordinamento: gli utenti non sanno subito dove trovarla.</p></div>
     </div>
     <img class="mockup-img" src="images/bancoposta-3-crop.png" alt="App Bancoposta: card sorting risultati">
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>03 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>03 / 08</span></div>
   </section>
 
   <section class="slide dec">
@@ -2996,13 +3315,76 @@ footer .avail{white-space:normal;min-width:0}
     <div class="closing">
       <p>Il punto di vista "esterno" che cercavamo è arrivato dagli utenti stessi: non serviva indovinare come avrebbero organizzato le informazioni, bastava chiederglielo nel modo giusto.</p>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>04 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>04 / 08</span></div>
+  </section>
+
+  <section class="slide tradeoffs">
+    <div class="slide-number"><span class="num">05</span> Scelte e alternative scartate</div>
+    <h2>Cosa ho scelto,<br>e cosa ho <em>lasciato fuori</em>.</h2>
+    <img class="mockup-img" src="images/bancoposta-td.jpg" alt="App Bancoposta: alternative a confronto" loading="lazy" onerror="this.remove()">
+    <div class="td-list td-num">
+
+      <article class="td">
+        <h4>Come fare la ricerca</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Un card sorting in versione guerrilla, rapido e a basso costo.</dd></div>
+          <div><dt>Scartato</dt><dd>Uno studio strutturato con campione controllato e analisi statistica dei raggruppamenti.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>Serviva un punto di vista esterno in tempi stretti, dentro un contesto già vincolato da SuperApp, Subscription Management e cruscotti esistenti. Meglio un'evidenza rapida prima di disegnare che una certezza statistica dopo.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Campione piccolo e non rappresentativo: i raggruppamenti emersi indirizzano le scelte, non le dimostrano.</dd></div>
+        </dl>
+      </article>
+
+      <article class="td">
+        <h4>Lista estesa o lista sintetica</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>L'Alternativa 2, con 5 righe sotto "Blocco carta" e le quattro voci pianificate accorpate in una sola.</dd></div>
+          <div><dt>Scartato</dt><dd>L'Alternativa 1, con ogni funzione a sé: 8 righe sotto "Blocco carta" e una lista più lunga da scorrere.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>Il card sorting aveva mostrato una categoria troppo ampia e le domiciliazioni come voce più ambigua. Accorpare le operazioni pianificate risponde a entrambi i problemi, mentre la lista estesa li lasciava aperti.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Accorpando, una funzione si raggiunge con un passaggio in più: si guadagna in leggibilità della lista, si perde in immediatezza su singole voci.</dd></div>
+        </dl>
+      </article>
+
+      <article class="td">
+        <h4>Dove mettere le domiciliazioni</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Dentro "Domiciliazioni e operazioni pianificate", insieme a bonifici ricorrenti, ricariche automatiche e automatismi.</dd></div>
+          <div><dt>Scartato</dt><dd>Una voce autonoma di primo livello, separata dalle altre operazioni ricorrenti.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>Una voce dedicata avrebbe risolto la visibilità ma non la categoria troppo ampia rilevata dal card sorting: il problema non era solo trovare le domiciliazioni, ma capire dove finissero le altre operazioni pianificate. Accorpandole sotto un'unica etichetta chiara, ho risolto entrambi i problemi insieme.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Le domiciliazioni sono una funzione delicata: nasconderle dentro un gruppo le rende meno visibili proprio a chi le cerca con urgenza.</dd></div>
+        </dl>
+      </article>
+
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>05 / 08</span></div>
+  </section>
+
+  <section class="slide">
+    <div class="slide-number"><span class="num">06</span> Come misurerei il successo</div>
+    <h2>Senza numeri pubblici,<br>resta il <em>criterio</em>.</h2>
+    <p class="body-text">I dati di utilizzo dell'app sono riservati e non posso riportarli. Queste sono le misure che userei per dire se la nuova architettura funziona.</p>
+    <div class="three-col">
+      <div class="col-item"><div class="num">01</div><h4>Trovare al primo colpo</h4><p>Quota di utenti che raggiunge domiciliazioni e massimali senza tornare indietro, confrontata con la struttura precedente.</p></div>
+      <div class="col-item"><div class="num">02</div><h4>Passaggi per arrivarci</h4><p>Numero medio di tocchi dal cruscotto alla funzione cercata, per verificare il costo dell'accorpamento.</p></div>
+      <div class="col-item"><div class="num">03</div><h4>Richieste di assistenza</h4><p>Contatti al supporto legati alla gestione di carta e conto: se la struttura è chiara, devono scendere.</p></div>
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>06 / 08</span></div>
+  </section>
+
+  <section class="slide tradeoffs">
+    <div class="slide-number"><span class="num">07</span> Cosa rifarei</div>
+    <h2>Cosa farei <em>diversamente</em> oggi.</h2>
+    <div class="three-col">
+      <div class="col-item"><div class="num">01</div><h4>Chiudere con un test sul wireframe</h4><p>Il card sorting dice come le persone raggruppano, non se poi trovano. Aggiungerei un tree test sulle due alternative prima di sceglierne una.</p></div>
+      <div class="col-item"><div class="num">02</div><h4>Tenere separate le domiciliazioni</h4><p>Essendo la voce più ambigua e la più delicata, oggi valuterei di darle visibilità propria invece di accorparla.</p></div>
+      <div class="col-item"><div class="num">03</div><h4>Allargare il campione</h4><p>Con poche persone in più, e un profilo di utenti meno omogeneo, il guerrilla avrebbe retto meglio le obiezioni interne.</p></div>
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>07 / 08</span></div>
   </section>
 
   <section class="slide contrast center">
-    <div class="slide-number"><span class="num">05</span> Chiusura</div>
+    <div class="slide-number"><span class="num">08</span> Chiusura</div>
     <p class="hmw">La struttura giusta non si <em>inventa</em> a tavolino: si scopre chiedendo agli utenti.</p>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>05 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>08 / 08</span></div>
   </section>
 </div>
 
@@ -3033,7 +3415,7 @@ footer .avail{white-space:normal;min-width:0}
     <div class="slide-number"><span class="num">01</span> Contesto</div>
     <h2>Un servizio con valore <em>legale</em>,<br>un funnel da chiarire.</h2>
     <p class="body-text">La PEC è un servizio di posta elettronica con validità legale in Italia, che consente di inviare e ricevere messaggi con valore equiparabile a una raccomandata con ricevuta di ritorno. L'obiettivo era riprogettare e ampliare l'esperienza d'uso del funnel di acquisto, su canale web.</p>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>01 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>01 / 08</span></div>
   </section>
 
   <section class="slide">
@@ -3044,7 +3426,7 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="num">02</div><h4>Obiettivo</h4><p>Progettare il nuovo flusso di vendita online del servizio, tramite un sito verticale dedicato.</p></div>
       <div class="col-item"><div class="num">03</div><h4>Soluzione</h4><p>Ricerca e navigazione intuitiva, processo d'acquisto semplificato, chiarezza e trasparenza, mobile responsive.</p></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>02 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>02 / 08</span></div>
   </section>
 
   <section class="slide">
@@ -3055,7 +3437,7 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="num">02</div><h4>Analisi quantitativa</h4><p>Metriche del funnel di vendita (conversioni, abbandoni) per valutare le performance attuali.</p></div>
       <div class="col-item"><div class="num">03</div><h4>Ricerca competitiva</h4><p>Analisi dei funnel di servizi simili per identificare punti di forza, debolezze e ispirazione.</p></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>03 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>03 / 08</span></div>
   </section>
 
   <section class="slide">
@@ -3066,7 +3448,7 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="num">02</div><h4>L'imprenditrice</h4><p>Usa la PEC per la corrispondenza aziendale. Cerca affidabilità e personalizzazione.</p></div>
       <div class="col-item"><div class="num">03</div><h4>Lo studente</h4><p>Comunica con istituzioni e università. Vuole un servizio semplice e accessibile.</p></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>04 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>04 / 08</span></div>
   </section>
 
   <section class="slide">
@@ -3076,7 +3458,71 @@ footer .avail{white-space:normal;min-width:0}
     <div class="closing">
       <p>Con un servizio a valore legale come la PEC, la fiducia si costruisce con la chiarezza del percorso, non con la persuasione: ogni passaggio doveva essere comprensibile prima ancora che convincente.</p>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>05 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>05 / 08</span></div>
+  </section>
+
+  <section class="slide tradeoffs">
+    <div class="slide-number"><span class="num">06</span> Scelte e alternative scartate</div>
+    <h2>Cosa abbiamo scelto,<br>e cosa abbiamo <em>lasciato fuori</em>.</h2>
+    <img class="mockup-img" src="images/pec-td.jpg" alt="PEC: alternative a confronto" loading="lazy" onerror="this.remove()">
+    <div class="td-list td-num">
+
+      <article class="td">
+        <h4>Dove far vivere il funnel</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Un sito verticale dedicato alla PEC, con il suo percorso di vendita.</dd></div>
+          <div><dt>Scartato</dt><dd>Tenere la vendita dentro il sito principale, accanto agli altri servizi.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>La PEC ha un ciclo di acquisto diverso dagli altri servizi, con bisogno di spiegare il valore legale prima di vendere: un sito dedicato permette un percorso editoriale e di conversione pensato solo per quello, senza competere con gli altri contenuti del sito principale.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Un sito separato va mantenuto a parte e rischia di allontanarsi, nel tempo, dal linguaggio del resto dei servizi.</dd></div>
+        </dl>
+      </article>
+
+      <article class="td">
+        <h4>Chiarezza o persuasione</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Un percorso trasparente, con condizioni e passaggi comprensibili prima della scelta.</dd></div>
+          <div><dt>Scartato</dt><dd>Le leve commerciali classiche del funnel: urgenza, confronto spinto tra piani, condizioni rimandate al fondo.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>La PEC ha valore legale: chi la compra si assume un obbligo, non solo una spesa. Un acquisto spinto senza capire produce disdette e richieste di assistenza, non clienti.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Un percorso più diretto e persuasivo avrebbe probabilmente convertito di più nell'immediato: la scelta della chiarezza è stata discussa con chi aveva obiettivi di vendita come un investimento sulla qualità del cliente acquisito, non come una rinuncia alla conversione.</dd></div>
+        </dl>
+      </article>
+
+      <article class="td">
+        <h4>Tre profili invece di uno</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Tre user personas distinte: il professionista, l'imprenditrice e lo studente.</dd></div>
+          <div><dt>Scartato</dt><dd>Un solo profilo medio di acquirente, con un unico percorso di offerta.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>Le tre personas hanno orientato soprattutto contenuti e linguaggio, più tecnico per il professionista, più orientato al business per l'imprenditrice, più semplice per lo studente, non offerte diverse: il funnel di acquisto resta unico.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Restando il funnel unico, le personas hanno inciso più sulla scrittura che sulla struttura: un rischio reale di restare un esercizio se non richiamate nelle revisioni successive dei contenuti.</dd></div>
+        </dl>
+      </article>
+
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>06 / 08</span></div>
+  </section>
+
+  <section class="slide">
+    <div class="slide-number"><span class="num">07</span> Come misurerei il successo</div>
+    <h2>Senza numeri pubblici,<br>resta il <em>criterio</em>.</h2>
+    <p class="body-text">I dati di conversione del funnel sono riservati e non posso riportarli. Queste sono le misure che userei per dire se il nuovo percorso funziona.</p>
+    <div class="four-col">
+      <div class="col-item"><div class="num">01</div><h4>Abbandono per passaggio</h4><p>Dove le persone si fermano lungo il funnel, confrontato con la versione precedente.</p></div>
+      <div class="col-item"><div class="num">02</div><h4>Offerta giusta al primo colpo</h4><p>Quota di acquisti completati senza tornare indietro a cambiare piano.</p></div>
+      <div class="col-item"><div class="num">03</div><h4>Assistenza prima dell'acquisto</h4><p>Contatti al supporto durante il funnel: se il percorso è chiaro, devono scendere.</p></div>
+      <div class="col-item"><div class="num">04</div><h4>Tenuta nel tempo</h4><p>Disdette e mancati rinnovi nei primi mesi, il segnale che dice se le persone avevano capito cosa stavano comprando.</p></div>
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>07 / 08</span></div>
+  </section>
+
+  <section class="slide tradeoffs">
+    <div class="slide-number"><span class="num">08</span> Cosa rifarei</div>
+    <h2>Cosa farei <em>diversamente</em> oggi.</h2>
+    <div class="three-col">
+      <div class="col-item"><div class="num">01</div><h4>Testare la comprensione, non il gradimento</h4><p>Su un servizio a valore legale chiederei alle persone di spiegare con parole loro cosa stanno acquistando, invece di chiedere se il percorso piace.</p></div>
+      <div class="col-item"><div class="num">02</div><h4>Collegare le personas alle decisioni</h4><p>Userei meno profili, ma legati a differenze reali nel funnel, invece di tre descrizioni che rischiano di non cambiare il progetto.</p></div>
+      <div class="col-item"><div class="num">03</div><h4>Concordare le metriche con il business</h4><p>Metterei disdette e assistenza accanto alla conversione fin dall'inizio, per non far sembrare la chiarezza un costo.</p></div>
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>08 / 08</span></div>
   </section>
 </div>
 
@@ -3108,7 +3554,7 @@ footer .avail{white-space:normal;min-width:0}
     <h2>Un account <em>disperso</em> in troppe schermate.</h2>
     <p class="body-text">Il Cockpit offre all'utente la possibilità di gestire le proprie informazioni personali e le impostazioni del profilo in un unico luogo, semplificando la gestione dell'account. Il termine "Cockpit" indica una dashboard che permette di monitorare e gestire le proprie attività in un più ampio processo di digitalizzazione dei servizi Poste.</p>
     <div class="wfx wfx-in"><div class="wfx-col"><div class="wfx-ph " aria-hidden="true"><div class="wfx-st"><span>9:41</span><span>5G</span></div><div class="wfx-y"><small>Ciao,</small>Mario</div><div class="wfx-sec" style="background:#fff;font-size:13px">Operazioni</div><div class="wfx-ic"><div>Traccia spedizione</div><div>Bonifico SEPA</div><div>Bollette e pagamenti</div></div><div class="wfx-banner">Il tuo consulente · Nome Cognome</div><div class="wfx-tab"><span>MyPoste</span><span>Operazioni</span><span>Pwallet</span><span>Mappe</span><span class="on">Menu</span></div></div></div><div class="wfx-notes"><p class="wfx-note ">Home dell'app: l'account non ha un posto suo, i dati personali vivono altrove.</p><p class="wfx-note r">Il Cockpit riunisce questi dati in un solo luogo.</p></div><p class="wfx-cap">Wireframe ridisegnato con dati fittizi.</p></div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>01 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>01 / 08</span></div>
   </section>
 
   <section class="slide contrast wfig">
@@ -3119,7 +3565,7 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="num">02</div><h4>Card Profilo</h4><p>Impostazioni di privacy e sicurezza, essenziali per il controllo completo delle operazioni.</p></div>
     </div>
     <img class="mockup-img" src="images/cockpit-3-crop.jpg" alt="Cockpit: il mio profilo">
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>02 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>02 / 08</span></div>
   </section>
 
   <section class="slide contrast wfig">
@@ -3131,7 +3577,7 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="num">03</div><h4>Azione Raccomandata</h4><p>Un'indicazione a bassa priorità, utile ma non urgente.</p></div>
     </div>
     <img class="mockup-img" src="images/cockpit-4-crop.jpg" alt="Cockpit: stati di lavorazione upgrade">
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>03 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>03 / 08</span></div>
   </section>
 
   <section class="slide contrast wfig">
@@ -3142,13 +3588,77 @@ footer .avail{white-space:normal;min-width:0}
     <div class="closing">
       <p>Distinguere i tre stati di un'azione (consigliata, bloccante, raccomandata) è stato il dettaglio che ha reso il Cockpit uno strumento che guida l'utente, invece di limitarsi a mostrargli delle impostazioni.</p>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>04 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>04 / 08</span></div>
+  </section>
+
+  <section class="slide tradeoffs">
+    <div class="slide-number"><span class="num">05</span> Scelte e alternative scartate</div>
+    <h2>Cosa ho scelto,<br>e cosa ho <em>lasciato fuori</em>.</h2>
+    <img class="mockup-img" src="images/cockpit-td.jpg" alt="Cockpit: alternative a confronto" loading="lazy" onerror="this.remove()">
+    <div class="td-list td-num">
+
+      <article class="td">
+        <h4>Tre stati invece di uno</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Distinguere azione consigliata, bloccante e raccomandata, ognuna con il suo peso visivo.</dd></div>
+          <div><dt>Scartato</dt><dd>Un unico stato di avviso per tutte le azioni in sospeso, più semplice da costruire e da mantenere.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>Nel Cockpit convivono cose molto diverse: un suggerimento che si può ignorare e un passaggio obbligatorio prima di poter operare. Trattarli allo stesso modo avrebbe insegnato all'utente a ignorarli tutti.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Tre stati sono tre regole da mantenere nel tempo: se chi aggiunge una funzione sceglie lo stato sbagliato, la gerarchia si consuma.</dd></div>
+        </dl>
+      </article>
+
+      <article class="td">
+        <h4>Riunire o lasciare distribuito</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Un unico posto per dati personali, credenziali e impostazioni del profilo.</dd></div>
+          <div><dt>Scartato</dt><dd>Tenere le impostazioni vicino alle funzioni che le usano, distribuite nell'app.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>Prima del Cockpit le impostazioni erano distribuite in più sezioni dell'app, e questo generava richieste di assistenza per trovare dove cambiare un dato. Accentrarle in un solo posto riduce il numero di percorsi da imparare.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Chi cerca un'impostazione mentre sta facendo altro deve uscire dal flusso e andare nel Cockpit.</dd></div>
+        </dl>
+      </article>
+
+      <article class="td">
+        <h4>Quanto esporre delle credenziali</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Username, numero di registrazione e password sulla stessa schermata, ognuno modificabile.</dd></div>
+          <div><dt>Scartato</dt><dd>Separare la password nelle impostazioni di sicurezza, lontano dagli altri dati.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>Le credenziali restano protette dai passaggi di verifica, conferma della password attuale, controlli in fase di modifica, non dalla loro posizione nell'app: concentrarle in un solo punto è una scelta di usabilità, non di sicurezza.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Concentrare le credenziali in un punto solo le rende più facili da gestire, anche per chi accede al telefono di qualcun altro.</dd></div>
+        </dl>
+      </article>
+
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>05 / 08</span></div>
+  </section>
+
+  <section class="slide">
+    <div class="slide-number"><span class="num">06</span> Come misurerei il successo</div>
+    <h2>Senza numeri pubblici,<br>resta il <em>criterio</em>.</h2>
+    <p class="body-text">I dati dell'app sono riservati e non posso riportarli. Queste sono le misure che userei per dire se il Cockpit funziona.</p>
+    <div class="four-col">
+      <div class="col-item"><div class="num">01</div><h4>Completamento del funnel</h4><p>Quanti arrivano dalla schermata dati fino alla modifica password senza abbandonare.</p></div>
+      <div class="col-item"><div class="num">02</div><h4>Azioni bloccanti risolte</h4><p>Tempo che passa tra la comparsa di un'azione bloccante e la sua risoluzione.</p></div>
+      <div class="col-item"><div class="num">03</div><h4>Ricerche interne</h4><p>Quante volte le persone cercano "password" o "dati personali" dentro l'app: se il Cockpit è chiaro, devono calare.</p></div>
+      <div class="col-item"><div class="num">04</div><h4>Errori nel cambio password</h4><p>Tentativi falliti prima del successo, per capire se i requisiti si leggono davvero prima di scrivere.</p></div>
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>06 / 08</span></div>
+  </section>
+
+  <section class="slide tradeoffs">
+    <div class="slide-number"><span class="num">07</span> Cosa rifarei</div>
+    <h2>Cosa farei <em>diversamente</em> oggi.</h2>
+    <div class="three-col">
+      <div class="col-item"><div class="num">01</div><h4>Scrivere le regole dei tre stati</h4><p>Lascerei al team una regola chiara su quando un'azione è bloccante e quando è solo consigliata, per evitare che col tempo diventi tutto urgente.</p></div>
+      <div class="col-item"><div class="num">02</div><h4>Testare con chi fa fatica</h4><p>Su un'app usata da milioni di persone proverei il Cockpit con utenti poco pratici di digitale, non solo con profili medi.</p></div>
+      <div class="col-item"><div class="num">03</div><h4>Guardare i dati di assistenza</h4><p>Partirei dalle richieste al supporto per capire quali impostazioni le persone non trovano, prima di decidere la struttura.</p></div>
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>07 / 08</span></div>
   </section>
 
   <section class="slide contrast center">
-    <div class="slide-number"><span class="num">05</span> Chiusura</div>
+    <div class="slide-number"><span class="num">08</span> Chiusura</div>
     <p class="hmw">Un buon account non si <em>nasconde</em>: si lascia gestire da un unico posto.</p>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>05 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>08 / 08</span></div>
   </section>
 </div>
 
@@ -3177,7 +3687,7 @@ footer .avail{white-space:normal;min-width:0}
     <h2>Due app, un solo <em>bisogno</em>.</h2>
     <p class="body-text">Chi aveva una carta Postepay e un conto Bancoposta doveva tenere due app, con due accessi, due linguaggi e due modi di muoversi. Per pagare una bolletta, ricaricare la carta o controllare i movimenti, la prima domanda era sempre la stessa: quale app apro? Il problema non era l'interfaccia di una delle due, ma il fatto che fossero due.</p>
     <div class="wfx"><div class="wfx-col"><div class="wfx-ph " aria-hidden="true"><div class="wfx-st"><span>9:41</span><span>5G</span></div><h5>Postepay</h5><div class="wfx-row"><div><span class="k">Carta</span><strong>•••• 1234</strong></div><span class="wfx-chip">Attiva</span></div><div class="wfx-sec">Movimenti</div><div class="wfx-row"><div><strong>Supermercato</strong></div></div><div class="wfx-row"><div><strong>Ricarica</strong></div></div><div class="wfx-btn">Ricarica carta</div></div><p class="wfx-note ">Postepay: la carta, la ricarica, i suoi movimenti.</p></div><div class="wfx-col"><div class="wfx-ph " aria-hidden="true"><div class="wfx-st"><span>9:41</span><span>5G</span></div><h5>Bancoposta</h5><div class="wfx-row"><div><span class="k">Conto</span><strong>•••• 5678</strong></div><span class="wfx-chip">Attivo</span></div><div class="wfx-sec">Movimenti</div><div class="wfx-row"><div><strong>Bonifico SEPA</strong></div></div><div class="wfx-row"><div><strong>Bolletta</strong></div></div><div class="wfx-btn">Nuovo bonifico</div></div><p class="wfx-note r">Bancoposta: il conto, i bonifici, i suoi movimenti.</p></div><p class="wfx-cap">Wireframe ridisegnati con dati fittizi.</p></div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>01 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>01 / 08</span></div>
   </section>
 
   <section class="slide contrast">
@@ -3188,7 +3698,7 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="num">02</div><h4>Sovrapposizioni</h4><p>Accesso, movimenti, profilo, notifiche e assistenza vivevano in entrambe, con nomi e posizioni diversi.</p></div>
       <div class="col-item"><div class="num">03</div><h4>Differenze</h4><p>La carta e il conto hanno logiche proprie: andavano rispettate, non appiattite in un unico modello.</p></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>02 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>02 / 08</span></div>
   </section>
 
   <section class="slide contrast">
@@ -3199,7 +3709,7 @@ footer .avail{white-space:normal;min-width:0}
       <div class="col-item"><div class="num">02</div><h4>Prima l'azione, poi il prodotto</h4><p>Si sceglie cosa fare (pagare, ricaricare, inviare) e solo dopo da quale prodotto. Prima era il contrario.</p></div>
       <div class="col-item"><div class="num">03</div><h4>Nessuno resta indietro</h4><p>Chi ha solo la carta o solo il conto vede un'app coerente, con ciò che gli serve e un invito chiaro ad attivare il resto.</p></div>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>03 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>03 / 08</span></div>
   </section>
 
   <section class="slide contrast wfig">
@@ -3210,13 +3720,87 @@ footer .avail{white-space:normal;min-width:0}
     <div class="closing">
       <p>Anche chi non ha ancora entrambi i prodotti trova la stessa struttura: l'app si completa quando si attiva il resto, senza cambiare abitudini.</p>
     </div>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>04 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>04 / 08</span></div>
+  </section>
+
+  <section class="slide tradeoffs">
+    <div class="slide-number"><span class="num">05</span> Scelte e alternative scartate</div>
+    <h2>Cosa abbiamo scelto,<br>e cosa abbiamo <em>lasciato fuori</em>.</h2>
+    <img class="mockup-img" src="images/oneapp-td.jpg" alt="One App: alternative a confronto" loading="lazy" onerror="this.remove()">
+    <div class="td-list td-num">
+
+      <article class="td">
+        <h4>Prima l'azione o prima il prodotto</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Si sceglie cosa fare, pagare, ricaricare, inviare, e solo dopo da quale prodotto.</dd></div>
+          <div><dt>Scartato</dt><dd>Mantenere l'ordine delle app originali: prima si entra nel prodotto, poi si opera.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>Le persone arrivavano all'app con un compito in testa, non con un prodotto. Partire dal prodotto le costringeva a sapere in anticipo da dove si paga, cioè a risolvere un problema nostro.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Chi usava una sola app perde la scorciatoia diretta a cui era abituato e deve passare dalla scelta del prodotto.</dd></div>
+        </dl>
+      </article>
+
+      <article class="td">
+        <h4>Unificare senza appiattire</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Un'unica struttura per le funzioni condivise, rispettando le logiche proprie di carta e conto.</dd></div>
+          <div><dt>Scartato</dt><dd>Un modello unico applicato a entrambi i prodotti, più coerente ma più distante da come funzionano davvero.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>Nella mappatura accesso, movimenti, profilo, notifiche e assistenza erano doppioni reali, mentre carta e conto hanno regole, limiti e operazioni diverse. Unificare i doppioni era un guadagno, unificare le differenze sarebbe stato un errore.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>L'app resta con due comportamenti diversi sotto la stessa interfaccia: la coerenza è nella struttura, non in ogni schermata.</dd></div>
+        </dl>
+      </article>
+
+      <article class="td">
+        <h4>Chi ha un prodotto solo</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Stessa struttura per tutti, con un invito chiaro ad attivare ciò che manca.</dd></div>
+          <div><dt>Scartato</dt><dd>Un'app ridotta per chi ha un solo prodotto, con le sezioni dell'altro nascoste.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>La scelta ha un obiettivo di attivazione: mostrare cosa l'app offre anche a chi non lo possiede ancora è un invito concreto, non solo un principio di coerenza visiva.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Chi non attiverà mai l'altro prodotto vede comunque inviti che per lui sono rumore.</dd></div>
+        </dl>
+      </article>
+
+      <article class="td">
+        <h4>Come portare le persone sulla nuova app</h4>
+        <dl>
+          <div><dt>Scelto</dt><dd>Convivenza temporanea delle due app, con la nuova app Poste Italiane proposta come aggiornamento consigliato e le vecchie app mantenute attive per un periodo di transizione.</dd></div>
+          <div><dt>Scartato</dt><dd>Un passaggio immediato e obbligato per tutti gli utenti, più rapido da comunicare ma più rischioso su una base di milioni di persone abituate a due app distinte.</dd></div>
+          <div class="td-why"><dt>Perché</dt><dd>Un passaggio forzato avrebbe spostato tutto il carico di apprendimento su un solo giorno, senza margine per correggere problemi emersi dall'uso reale. La convivenza temporanea permette di osservare l'adozione e intervenire prima di ritirare le vecchie app.</dd></div>
+          <div><dt>Compromesso accettato</dt><dd>Durante la transizione convivono due esperienze diverse per lo stesso bisogno: chi è passato alla nuova app e chi è rimasto sulle vecchie non hanno la stessa interfaccia, e serve comunicazione continua per guidare il passaggio.</dd></div>
+        </dl>
+      </article>
+
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>05 / 08</span></div>
+  </section>
+
+  <section class="slide">
+    <div class="slide-number"><span class="num">06</span> Come misurerei il successo</div>
+    <h2>Senza numeri pubblici,<br>resta il <em>criterio</em>.</h2>
+    <p class="body-text">I dati dell'app sono riservati e non posso riportarli. Queste sono le misure che userei per dire se l'unificazione ha funzionato.</p>
+    <div class="four-col">
+      <div class="col-item"><div class="num">01</div><h4>Operazioni completate</h4><p>Quota di bonifici e ricariche portati a termine dopo l'unione, confrontata con le due app separate.</p></div>
+      <div class="col-item"><div class="num">02</div><h4>Percorsi a vuoto</h4><p>Quante volte si entra in un prodotto e si torna indietro: il segnale che la scelta iniziale era ancora difficile.</p></div>
+      <div class="col-item"><div class="num">03</div><h4>Tenuta dopo la migrazione</h4><p>Utenti attivi nelle settimane successive al passaggio, per vedere chi si è perso per strada.</p></div>
+      <div class="col-item"><div class="num">04</div><h4>Assistenza e recensioni</h4><p>Contatti al supporto e valutazioni negli store nel periodo di migrazione, lette per tema.</p></div>
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>06 / 08</span></div>
+  </section>
+
+  <section class="slide tradeoffs">
+    <div class="slide-number"><span class="num">07</span> Cosa rifarei</div>
+    <h2>Cosa farei <em>diversamente</em> oggi.</h2>
+    <div class="three-col">
+      <div class="col-item"><div class="num">01</div><h4>Progettare la migrazione come parte del design</h4><p>Tratterei il passaggio dalle due app alla nuova come un percorso da disegnare, con le sue schermate, non come un momento tecnico.</p></div>
+      <div class="col-item"><div class="num">02</div><h4>Testare con chi usa una sola app</h4><p>È il profilo che ci guadagna meno e rischia di più. Lo metterei al centro dei test, non ai margini.</p></div>
+      <div class="col-item"><div class="num">03</div><h4>Fissare prima cosa significa riuscita</h4><p>Su un progetto di questa scala concorderei le metriche con il business prima di iniziare, non a rilascio avvenuto.</p></div>
+    </div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>07 / 08</span></div>
   </section>
 
   <section class="slide contrast center">
-    <div class="slide-number"><span class="num">05</span> Chiusura</div>
+    <div class="slide-number"><span class="num">08</span> Chiusura</div>
     <p class="hmw">Due app diventano una quando l'utente smette di <em>chiedersi</em> quale aprire.</p>
-    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>05 / 05</span></div>
+    <div class="slide-footer"><span><span class="dot"></span>Case Study</span><span>08 / 08</span></div>
   </section>
 </div>
 
